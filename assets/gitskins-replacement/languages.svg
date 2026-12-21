@@ -143,16 +143,16 @@
 
     <text x="48" y="165" fill="#f0f3ff" font-size="25"
       font-family="Segoe UI,Arial" font-weight="600">
-      37.2%
+      36.6%
     </text>
 
     <rect x="48" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="48" y="183" width="46.44"
+    <rect x="48" y="183" width="45.81"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="46.44"
+        from="0" to="45.81"
         dur="1.4s" fill="freeze"/>
     </rect>
     
@@ -163,16 +163,16 @@
 
     <text x="212" y="165" fill="#f0f3ff" font-size="25"
       font-family="Segoe UI,Arial" font-weight="600">
-      33.1%
+      34.0%
     </text>
 
     <rect x="212" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="212" y="183" width="41.39"
+    <rect x="212" y="183" width="42.53"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="41.39"
+        from="0" to="42.53"
         dur="1.4s" fill="freeze"/>
     </rect>
     
@@ -183,16 +183,16 @@
 
     <text x="376" y="165" fill="#f0f3ff" font-size="25"
       font-family="Segoe UI,Arial" font-weight="600">
-      19.7%
+      19.4%
     </text>
 
     <rect x="376" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="376" y="183" width="24.57"
+    <rect x="376" y="183" width="24.24"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="24.57"
+        from="0" to="24.24"
         dur="1.4s" fill="freeze"/>
     </rect>
     
@@ -203,16 +203,16 @@
 
     <text x="540" y="165" fill="#f0f3ff" font-size="25"
       font-family="Segoe UI,Arial" font-weight="600">
-      3.6%
+      3.5%
     </text>
 
     <rect x="540" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="540" y="183" width="4.47"
+    <rect x="540" y="183" width="4.40"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="4.47"
+        from="0" to="4.40"
         dur="1.4s" fill="freeze"/>
     </rect>
     
@@ -229,10 +229,10 @@
     <rect x="704" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="704" y="183" width="3.12"
+    <rect x="704" y="183" width="3.08"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="3.12"
+        from="0" to="3.08"
         dur="1.4s" fill="freeze"/>
     </rect>
     
