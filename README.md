@@ -1,0 +1,189 @@
+<div align="center">
+  <img src="./assets/hint.svg"
+       width="100%"
+       alt="推荐使用深色模式观看" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=个人%20Readme&fontSize=40&fontAlignY=35&animation=fadeIn" />
+</div>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle" align="center">
+<img src="./assets/gitskins-replacement/intro.svg"
+     width="100%"
+     alt="iceflow introduction" />
+ 
+ [![bilibili](https://img.shields.io/badge/bilibili-iceflow_official-pink?logo=bilibili)](https://space.bilibili.com/368780828)<img src="https://img.shields.io/badge/fans-1.3k+-pink?style=social">
+
+<div id="title" align=center>
+
+![Modern C++ template][github-sub-title:img]
+
+[github-sub-title:img]: https://readme-typing-svg.herokuapp.com?font=Segoe+Script&center=true&height=29&lines=hkiceflow.
+
+[![MPV-net](https://img.shields.io/badge/code-MPV_net-blue?logo=mpv)]([https://www.bilibili.com/video/BV1am421M7rH](https://github.com/hkiceflow/mpv_video)) 
+
+![](https://img.shields.io/badge/专注-学习-yellow) 
+![](https://img.shields.io/badge/性格-开放-orange) 
+![](https://img.shields.io/badge/爱好-二次元-red)
+
+<div><sub>Buildings that were once located at Florida State University, Florida, USA</sub></div>
+</div>
+
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="./assets/gitskins-replacement/profile.svg"
+     width="100%"
+     alt="iceflow GitHub profile" />
+</td>
+</tr>
+</table>
+</div>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+![](./src/header_.png)
+<a href="https://www.python.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" align="right" height="48" width="48" ></a>
+
+<p align="center" style="margin: 0; padding: 0; line-height: 1;">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Zhi+Mang+Xing&color=FFA500&center=true&vCenter=true&size=22&width=700&height=28&pause=3000&duration=4000&repeat=true&lines=%E4%B8%80%E4%B8%AA%E8%83%BD%E5%A4%9F%E5%8D%87%E8%B5%B7%E6%9C%88%E4%BA%AE%E7%9A%84%E8%BA%AB%E4%BD%93%EF%BC%8C%E5%BF%85%E7%84%B6%E9%A9%BC%E4%BD%8F%E4%BA%86%E6%97%A0%E6%95%B0%E6%AC%A1%E7%9A%84%E6%97%A5%E8%90%BD" alt="一个能够升起月亮的身体，必然驼住了无数次的日落" />
+</p>
+
+| **常用**                | **软件及技术**                                      |
+|-------------------------|-----------------------------------------------------|
+| **语言/集成开发环境**   | ![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Pycharm Badge](https://img.shields.io/badge/-Pycharm-3776AB?style=flat&logo=pycharm&logoColor=white) [![](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com) [![Markdown Badge](https://img.shields.io/badge/-Markdown-2088FF?style=flat&logo=Markdown&logoColor=white)](https://github.com/BEPb/BEPb) ![PyTorch](http://img.shields.io/badge/-PyTorch-eee?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Git](https://img.shields.io/badge/-Git-004400?style=flat&logo=git)&nbsp; ![CApi](https://img.shields.io/badge/CApi-yellow?logo=caip) ![mindline](https://img.shields.io/badge/mindline-white?logo=mindline) ![CSS](https://img.shields.io/badge/CSS-green?logo=css) ![JavaScript](https://img.shields.io/badge/JavaScript-red?logo=javascript) ![HTML](https://img.shields.io/badge/HTML-green?logo=html)|
+| **工作/学习 平台/方式** | [![GitHub](https://img.shields.io/badge/-GitHub-444444?style=flat&logo=github)](https://github.com/hkiceflow) ![GitLab](https://img.shields.io/badge/-GitLab-444444?style=flat&logo=GitLab)&nbsp; ![youtube](https://img.shields.io/badge/youtube-red?logo=youtube) [![bilibili](https://img.shields.io/badge/bilibili-pink?logo=bilibili)](https://space.bilibili.com/368780828) ![Linkedin](https://img.shields.io/badge/Linkedin-blue?logo=linkedin) ![obsidian](https://img.shields.io/badge/obsidian-purple?logo=obsidian) ![Alist](https://img.shields.io/badge/Alist-blue?logo=Alist) ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-purple?logo=davinci-resolve)  ![Emby](https://img.shields.io/badge/Emby-green?logo=Emby) ![RaiDrive](https://img.shields.io/badge/RaiDrive-blue?logo=raidrive) ![Docker](https://img.shields.io/badge/Docker-blue?logo=docker) ![Home_Assistant](https://img.shields.io/badge/Home_Assistant-blue?logo=home-assistant) ![Edge](https://img.shields.io/badge/Edge-white?logo=microsoft-edge) ![Tor_Browser](https://img.shields.io/badge/Tor_Browser-purple?logo=tor-browser) ![DioHub](https://img.shields.io/badge/DioHub-white?logo=diohub) ![Fluent_Reader](https://img.shields.io/badge/Fluent_Reader-blue?logo=fluent-reader)|
+| **辅助类工具**          | ![ChatGPT](https://img.shields.io/badge/-ChatGPT-444444?style=flat&logo=chatgpt)&nbsp;  [![](https://img.shields.io/badge/-VS_Code_Plugins-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com) ![ima](https://img.shields.io/badge/ima-white?logo=ima) ![Chatbox](https://img.shields.io/badge/Chatbox-yellow?logo=chatbox) ![AI Agent](https://img.shields.io/badge/AI_Agent-gray)  ![Autobangumi](https://img.shields.io/badge/Autobangumi-purple?logo=autobangumi)  ![Cloudflare](https://img.shields.io/badge/Cloudflare-white?logo=cloudflare)  ![ClouDNS](https://img.shields.io/badge/ClouDNS-orange?logo=cloudflare) ![V2ray](https://img.shields.io/badge/V2ray-blue?logo=v2ray) ![DeepSeek](https://img.shields.io/badge/DeepSeek-blue?logo=deepseek) ![Tampermonkey](https://img.shields.io/badge/Tampermonkey-black?logo=Tampermonkey) ![Shizuku](https://img.shields.io/badge/Shizuku-purple?logo=shizuku) ![Scene](https://img.shields.io/badge/Scene-blue?logo=scene)|
+| **技能/证书**           | ![microsoft generative ai](https://img.shields.io/badge/microsoft_generative_ai-green?logo=microsoft) ![HUAWEI Harmonyos Basic Developer](https://img.shields.io/badge/HUAWEI_Harmonyos_Basic_Developer-red?logo=HUAWEI) ![Huawei Push User Growth Service Junior Optimization Specialist](https://img.shields.io/badge/Huawei_Push_User_Growth_Service_Junior_Optimization_Specialist-red?logo=HUAWEI) ![Ali DAMO Senior Artificial Intelligence Trainer](https://img.shields.io/badge/Ali_DAMO_Senior_Artificial_Intelligence_Trainer-orange?logo=alibaba) ![Ali Business Consultant Data Analysis Specialist](https://img.shields.io/badge/Ali_Business_Consultant_Data_Analysis_Specialist-orange) ![Ali Business Analyst Operations Specialist](https://img.shields.io/badge/Ali_Business_Analyst_Operations_Specialist-orange)|
+| **当前软件开发**        | [![mpvnet](https://img.shields.io/badge/mpvnet-blue?logo=mpv)](https://github.com/hkiceflow/mpv_video)|
+| **兴趣/爱好**           | ![MiKan-Project](https://img.shields.io/badge/MiKan_Project-yellow?logo=mikan-project) ![Steam](https://img.shields.io/badge/Steam-black?logo=steam) ![Epic](https://img.shields.io/badge/Epic-black?logo=epic-games)  ![Battle.net](https://img.shields.io/badge/Battle.net-blue?logo=battle.net) ![Ubisoft](https://img.shields.io/badge/Ubisoft-black?logo=ubisoft) ![PlayStation](https://img.shields.io/badge/PlayStation-blue?logo=playstation) ![Xbox](https://img.shields.io/badge/Xbox-green?logo=xbox) ![Origin](https://img.shields.io/badge/Origin-orange?logo=origin) ![X](https://img.shields.io/badge/X-black?logo=x) ![Facebook](https://img.shields.io/badge/Facebook-blue?logo=facebook) ![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram) ![Discord](https://img.shields.io/badge/Discord-purple?logo=discord) ![Instagram](https://img.shields.io/badge/Instagram-pink?logo=instagram) ![Twitch](https://img.shields.io/badge/Twitch-purple?logo=twitch) ![Pixiv](https://img.shields.io/badge/Pixiv-blue?logo=pixiv) ![OKX](https://img.shields.io/badge/OKX-black?logo=okx) ![Gate](https://img.shields.io/badge/Gate-white?logo=gate) ![咖啡师](https://img.shields.io/badge/咖啡师-brown) ![调酒师](https://img.shields.io/badge/调酒师-D4AF37) ![茶艺师](https://img.shields.io/badge/茶艺师-654321) ![剪辑师](https://img.shields.io/badge/剪辑师-4169A1) ![调色师](https://img.shields.io/badge/调色师-7952A0)|
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>团队快速评估</h3>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/brief.svg"
+       width="100%"
+       alt="iceflow professional profile brief" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>Github 核心成果概览</h3>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/stats.svg" width="100%" alt="iceflow GitHub statistics" loading="lazy" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>精选项目</h3>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/projects.svg" width="100%" alt="hkiceflow projects visual" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>技术工具包 <sub>· 我未上传 code 信息，直接更新 Releases</sub></h3>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/stack.svg" width="100%" alt="iceflow technology stack" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>语言分布</h3>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/languages.svg"
+       width="100%"
+       alt="Programming language distribution" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>Consistency signal</h3>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/heatmap.svg" width="100%" alt="iceflow contribution activity" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<h3>🏆 GitHub Trophies</h3>
+
+<img src="./assets/gitskins-replacement/trophies.svg" width="100%" loading="lazy" alt="GitHub Trophies">
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/divider.svg"
+       width="100%"
+       alt="Animated divider" />
+</p>
+
+<p align="center">
+  <img src="./assets/gitskins-replacement/social.svg" width="100%" alt="hkiceflow social visual" />
+</p>
+
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle">
+<img src="./assets/gitskins-replacement/collaboration.svg"
+     width="100%"
+     alt="期待与你共同打造下一个作品" />
+</td>
+<td width="38%" valign="middle" align="right">
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://x.com/hkiceflow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hkiceflow" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/iceflow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="iceflow" height="30" width="40" /></a>
+<a href="https://fb.com/iceflow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="iceflow" height="30" width="40" /></a>
+<a href="https://instagram.com/iceflow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iceflow" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/@iceflow7311" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@iceflow7311" height="30" width="40" /></a>
+<br />
+<br />
+<a href="mailto:hkiceflow@gmail.com"><img src="https://img.shields.io/badge/Gmail-hkiceflow%40gmail.com-white?style=social&logo=gmail" alt="Gmail"></a>
+</p>
+<a href="https://github.com/hkiceflow"><img src="https://img.shields.io/badge/Github-black?logo=github" alt="Github"></a><br />
+<a href="https://space.bilibili.com/368780828"><img src="https://img.shields.io/badge/Bilibili-pink?logo=bilibili" alt="Bilibili"></a><br />
+<a href="https://x.com/hkiceflow"><img src="https://img.shields.io/badge/X-black?logo=x" alt="X"></a><br />
+</td>
+</tr>
+</table>

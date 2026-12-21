@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="900" height="330" viewBox="0 0 900 330">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#10182d"/>
+        <stop offset="100%" stop-color="#17112b"/>
+      </linearGradient>
+
+      <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#62a8ff"/>
+        <stop offset="55%" stop-color="#9b7bff"/>
+        <stop offset="100%" stop-color="#e18bff"/>
+      </linearGradient>
+
+      <linearGradient id="rgbBorder"
+        x1="0" y1="0" x2="1" y2="1">
+
+        <stop offset="0%" stop-color="#FF0000"/>
+        <stop offset="33%" stop-color="#00FF00"/>
+        <stop offset="67%" stop-color="#0000FF"/>
+        <stop offset="100%" stop-color="#FF0000"/>
+
+        <animateTransform
+          attributeName="gradientTransform"
+          type="rotate"
+          from="0 0.5 0.5"
+          to="360 0.5 0.5"
+          dur="12s"
+          repeatCount="indefinite"/>
+      </linearGradient>
+    </defs>
+
+    <rect width="100%" height="100%" rx="18" fill="url(#bg)"
+      stroke="#34415f" stroke-width="1"/>
+
+
+    <defs>
+      <clipPath id="briefNebulaClip">
+        <rect width="900" height="330" rx="18"/>
+      </clipPath>
+
+      <radialGradient id="nebulaBlue">
+        <stop offset="0%" stop-color="#398dff" stop-opacity=".48"/>
+        <stop offset="55%" stop-color="#3565d8" stop-opacity=".20"/>
+        <stop offset="100%" stop-color="#3565d8" stop-opacity="0"/>
+      </radialGradient>
+
+      <radialGradient id="nebulaPurple">
+        <stop offset="0%" stop-color="#a56aff" stop-opacity=".42"/>
+        <stop offset="55%" stop-color="#7951d6" stop-opacity=".18"/>
+        <stop offset="100%" stop-color="#7951d6" stop-opacity="0"/>
+      </radialGradient>
+
+      <radialGradient id="nebulaCyan">
+        <stop offset="0%" stop-color="#55d9ff" stop-opacity=".30"/>
+        <stop offset="100%" stop-color="#55d9ff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    
+<g clip-path="url(#briefNebulaClip)" pointer-events="none">
+ <!-- Slowly rotating nebula -->
+      <g>
+        <animateTransform
+          attributeName="transform"
+          attributeType="XML"
+          type="rotate"
+          values="0 450 165;360 450 165"
+          dur="8s"
+          repeatCount="indefinite"/>
+
+        <g opacity=".55">
+
+        <ellipse cx="180" cy="90" rx="260" ry="105"
+          fill="url(#nebulaBlue)"/>
+
+        <ellipse cx="650" cy="70" rx="300" ry="115"
+          fill="url(#nebulaPurple)"/>
+
+        <ellipse cx="450" cy="230" rx="330" ry="100"
+          fill="url(#nebulaCyan)"/>
+
+        <ellipse cx="820" cy="260" rx="230" ry="100"
+          fill="url(#nebulaBlue)"/>
+        </g>
+      </g>
+
+      <!-- Star field -->
+      <g fill="#d8eaff">
+        <circle cx="105" cy="20" r="1.2">
+          <animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="185" cy="52" r=".9">
+          <animate attributeName="opacity" values=".2;.9;.2" dur="4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="270" cy="16" r="1.5">
+          <animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="350" cy="68" r="1">
+          <animate attributeName="opacity" values=".2;.8;.2" dur="3.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="430" cy="18" r="1.3">
+          <animate attributeName="opacity" values=".25;1;.25" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="520" cy="48" r=".8">
+          <animate attributeName="opacity" values=".2;.9;.2" dur="4.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="610" cy="17" r="1.4">
+          <animate attributeName="opacity" values=".3;1;.3" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="700" cy="58" r="1">
+          <animate attributeName="opacity" values=".2;.9;.2" dur="3.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="790" cy="22" r="1.5">
+          <animate attributeName="opacity" values=".25;1;.25" dur="3.1s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="860" cy="65" r=".9">
+          <animate attributeName="opacity" values=".2;.8;.2" dur="4s" repeatCount="indefinite"/>
+        </circle>
+
+        <circle cx="55" cy="90" r="1.1"/>
+        <circle cx="145" cy="78" r=".8"/>
+        <circle cx="235" cy="88" r="1.3"/>
+        <circle cx="325" cy="95" r=".8"/>
+        <circle cx="415" cy="83" r="1.1"/>
+        <circle cx="505" cy="92" r="1.4"/>
+        <circle cx="595" cy="78" r=".9"/>
+        <circle cx="685" cy="91" r="1.2"/>
+        <circle cx="775" cy="82" r=".8"/>
+        <circle cx="845" cy="100" r="1.2"/>
+
+        <circle cx="18" cy="180" r="1"/>
+        <circle cx="880" cy="155" r="1.2"/>
+        <circle cx="15" cy="270" r="1.3"/>
+        <circle cx="885" cy="285" r=".9"/>
+        <circle cx="100" cy="320" r="1"/>
+        <circle cx="300" cy="318" r="1.2"/>
+        <circle cx="570" cy="320" r=".9"/>
+        <circle cx="800" cy="318" r="1.3"/>
+      </g>
+    </g>
+    <circle cx="870" cy="10" r="100"
+      fill="#765cff" opacity=".07"/>
+
+    <text x="28" y="39" fill="#f0f3ff" font-size="20"
+      font-family="Segoe UI,Arial" font-weight="600">Professional Snapshot</text>
+
+    <text x="28" y="61" fill="#8998b8" font-size="11"
+      font-family="Segoe UI,Arial" letter-spacing="2">RECRUITER SIGNAL BRIEF · HKICEFLOW</text>
+
+    <rect x="28" y="76" width="54" height="3" rx="2"
+      fill="url(#accent)"/>
+    
+    <rect x="28" y="95" width="270" height="216" rx="12"
+      fill="#0c1426" stroke="#34415f" stroke-width="1"/>
+
+    <rect x="315" y="95" width="270" height="216" rx="12"
+      fill="#0c1426" stroke="#34415f" stroke-width="1"/>
+
+    <rect x="602" y="95" width="270" height="216" rx="12"
+      fill="#0c1426" stroke="#34415f" stroke-width="1"/>
+
+    <text x="48" y="123" fill="#dce5ff" font-size="13"
+      font-family="Segoe UI,Arial" font-weight="600">
+      职位 / 角色匹配度
+    </text>
+
+    <text x="335" y="123" fill="#dce5ff" font-size="13"
+      font-family="Segoe UI,Arial" font-weight="600">
+      公开证明
+    </text>
+
+    <text x="622" y="123" fill="#dce5ff" font-size="13"
+      font-family="Segoe UI,Arial" font-weight="600">
+      GitHub Momentum
+    </text>
+
+    <line x1="44" y1="136" x2="282" y2="136"
+      stroke="#34415f" stroke-width="1"/>
+    <line x1="331" y1="136" x2="569" y2="136"
+      stroke="#34415f" stroke-width="1"/>
+    <line x1="618" y1="136" x2="856" y2="136"
+      stroke="#34415f" stroke-width="1"/>
+
+    <text x="48" y="158" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">软硬件开发工程师</text>
+    
+    <text x="48" y="179" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">测试工程师</text>
+    
+    <text x="48" y="200" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">交互设计师</text>
+    
+    <text x="48" y="221" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">产品经理</text>
+    
+    <text x="48" y="242" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">CEO</text>
+    
+    <text x="48" y="263" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">剪辑师</text>
+    
+    <text x="48" y="284" fill="#aebcda" font-size="12"
+      font-family="Segoe UI,Arial">调色师</text>
+    
+    <a href="https://github.com/hkiceflow/mpv_video"
+       target="_blank">
+      <!-- mpv purple logo -->
+      <circle cx="359" cy="174" r="19" fill="#ffffff"/>
+      <circle cx="359" cy="174" r="17" fill="#493078"/>
+      <circle cx="359" cy="174" r="14" fill="#8056c7"/>
+      <circle cx="359" cy="174" r="9.5" fill="#f2edff"/>
+      <path d="M356 168.5 L364.5 174 L356 179.5 Z"
+        fill="#6741a8"/>
+
+      <text x="389" y="173" fill="#f0f3ff" font-size="13"
+        font-family="Segoe UI,Arial" font-weight="600">
+        mpv_video
+      </text>
+      <text x="389" y="191" fill="#8abaff" font-size="10"
+        font-family="Segoe UI,Arial">
+        github.com/hkiceflow/mpv_video
+      </text>
+    </a>
+
+    <a href="https://space.bilibili.com/368780828"
+       target="_blank">
+      <!-- Bilibili logo -->
+      <rect x="342" y="221" width="34" height="27" rx="7"
+        fill="#00a1d6"/>
+      <path d="M350 220 L346 214 M368 220 L372 214"
+        stroke="#00a1d6" stroke-width="3" stroke-linecap="round"/>
+      <path d="M352 232 V239 M366 232 V239"
+        stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+
+      <text x="389" y="237" fill="#f0f3ff" font-size="13"
+        font-family="Segoe UI,Arial" font-weight="600">
+        哔哩哔哩
+      </text>
+      <text x="389" y="255" fill="#8abaff" font-size="10"
+        font-family="Segoe UI,Arial">
+        space.bilibili.com/368780828
+      </text>
+    </a>
+
+    <text x="627" y="177" fill="#f0f3ff" font-size="29"
+      font-family="Segoe UI,Arial" font-weight="600">
+      511
+    </text>
+    <text x="627" y="195" fill="#8998b8" font-size="10"
+      font-family="Segoe UI,Arial" letter-spacing="1.2">
+      CONTRIBUTIONS
+    </text>
+
+    <text x="627" y="243" fill="#f0f3ff" font-size="29"
+      font-family="Segoe UI,Arial" font-weight="600">
+      1
+    </text>
+    <text x="627" y="261" fill="#8998b8" font-size="10"
+      font-family="Segoe UI,Arial" letter-spacing="1.2">
+      CURRENT STREAK
+    </text>
+
+    <rect x="2" y="2"
+      width="896" height="326"
+      rx="16"
+      fill="none"
+      stroke="url(#rgbBorder)"
+      stroke-width="6"/>
+    </svg>
+    
