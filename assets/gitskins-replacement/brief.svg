@@ -145,7 +145,7 @@
       font-family="Segoe UI,Arial" font-weight="600">Professional Snapshot</text>
 
     <text x="28" y="61" fill="#8998b8" font-size="11"
-      font-family="Segoe UI,Arial" letter-spacing="2">RECRUITER SIGNAL BRIEF · HKICEFLOW</text>
+      font-family="Segoe UI,Arial" letter-spacing="2">RECRUITER SIGNAL BRIEF · CHRONICLE-IRAS</text>
 
     <rect x="28" y="76" width="54" height="3" rx="2"
       fill="url(#accent)"/>
@@ -182,69 +182,59 @@
       stroke="#34415f" stroke-width="1"/>
 
     <text x="48" y="158" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">软硬件开发工程师</text>
+      font-family="Segoe UI,Arial">全栈开发工程师</text>
     
     <text x="48" y="179" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">测试工程师</text>
+      font-family="Segoe UI,Arial">AI 应用开发者</text>
     
     <text x="48" y="200" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">交互设计师</text>
+      font-family="Segoe UI,Arial">Qt 桌面应用开发者</text>
     
     <text x="48" y="221" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">产品经理</text>
+      font-family="Segoe UI,Arial">开源项目作者</text>
     
     <text x="48" y="242" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">CEO</text>
+      font-family="Segoe UI,Arial">自动化工具作者</text>
     
-    <text x="48" y="263" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">剪辑师</text>
-    
-    <text x="48" y="284" fill="#aebcda" font-size="12"
-      font-family="Segoe UI,Arial">调色师</text>
-    
-    <a href="https://github.com/hkiceflow/mpv_video"
+    <a href="https://github.com/Chronicle-IRAS/qt-blueprint-generator"
        target="_blank">
-      <!-- mpv purple logo -->
-      <circle cx="359" cy="174" r="19" fill="#ffffff"/>
-      <circle cx="359" cy="174" r="17" fill="#493078"/>
-      <circle cx="359" cy="174" r="14" fill="#8056c7"/>
-      <circle cx="359" cy="174" r="9.5" fill="#f2edff"/>
-      <path d="M356 168.5 L364.5 174 L356 179.5 Z"
-        fill="#6741a8"/>
+      <circle cx="359" cy="174" r="19" fill="#101a30"
+        stroke="#4c8dff" stroke-width="1.5"/>
+      <text x="359" y="179" text-anchor="middle"
+        fill="#8abaff" font-size="16"
+        font-family="Segoe UI,Arial">★</text>
 
       <text x="389" y="173" fill="#f0f3ff" font-size="13"
         font-family="Segoe UI,Arial" font-weight="600">
-        mpv_video
+        qt-blueprint-generator
       </text>
       <text x="389" y="191" fill="#8abaff" font-size="10"
         font-family="Segoe UI,Arial">
-        github.com/hkiceflow/mpv_video
+        ★ 1 · Forks 2
       </text>
     </a>
 
-    <a href="https://space.bilibili.com/368780828"
+    <a href="https://github.com/Chronicle-IRAS/monitor"
        target="_blank">
-      <!-- Bilibili logo -->
-      <rect x="342" y="221" width="34" height="27" rx="7"
-        fill="#00a1d6"/>
-      <path d="M350 220 L346 214 M368 220 L372 214"
-        stroke="#00a1d6" stroke-width="3" stroke-linecap="round"/>
-      <path d="M352 232 V239 M366 232 V239"
-        stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="359" cy="236" r="19" fill="#101a30"
+        stroke="#4c8dff" stroke-width="1.5"/>
+      <text x="359" y="241" text-anchor="middle"
+        fill="#8abaff" font-size="16"
+        font-family="Segoe UI,Arial">★</text>
 
-      <text x="389" y="237" fill="#f0f3ff" font-size="13"
+      <text x="389" y="235" fill="#f0f3ff" font-size="13"
         font-family="Segoe UI,Arial" font-weight="600">
-        哔哩哔哩
+        monitor
       </text>
-      <text x="389" y="255" fill="#8abaff" font-size="10"
+      <text x="389" y="253" fill="#8abaff" font-size="10"
         font-family="Segoe UI,Arial">
-        space.bilibili.com/368780828
+        ★ 1 · Forks 1
       </text>
     </a>
 
     <text x="627" y="177" fill="#f0f3ff" font-size="29"
       font-family="Segoe UI,Arial" font-weight="600">
-      511
+      160
     </text>
     <text x="627" y="195" fill="#8998b8" font-size="10"
       font-family="Segoe UI,Arial" letter-spacing="1.2">
@@ -253,7 +243,7 @@
 
     <text x="627" y="243" fill="#f0f3ff" font-size="29"
       font-family="Segoe UI,Arial" font-weight="600">
-      1
+      2
     </text>
     <text x="627" y="261" fill="#8998b8" font-size="10"
       font-family="Segoe UI,Arial" letter-spacing="1.2">

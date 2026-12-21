@@ -8,7 +8,7 @@ from collections import Counter
 from datetime import datetime, timezone, timedelta
 from xml.sax.saxutils import escape
 
-USERNAME = "hkiceflow"
+USERNAME = "Chronicle-IRAS"
 TOKEN = os.environ["GITHUB_TOKEN"]
 OUTPUT_DIR = "assets/gitskins-replacement"
 
@@ -926,9 +926,10 @@ def write_svg(filename, content):
 
 query = """
 {
-  user(login: "hkiceflow") {
+  user(login: "Chronicle-IRAS") {
     name
     login
+    bio
     avatarUrl
     createdAt
     followers { totalCount }
@@ -983,6 +984,7 @@ query = """
 """
 
 user = github_graphql(query)["user"]
+bio = (user.get("bio") or "Everything is AI").strip()
 
 repo_data = user["repositories"]
 repos = repo_data["nodes"]
@@ -1063,11 +1065,7 @@ for repo in repos:
 total_language_bytes = sum(language_bytes.values()) or 1
 
 display_languages = [
-    "GLSL",
-    "Lua",
-    "Python",
-    "C",
-    "Batchfile",
+    name for name, _ in language_bytes.most_common(5)
 ]
 
 # 1. Statistics
@@ -1209,7 +1207,7 @@ while (
     streak_date -= timedelta(days=1)
 svg = svg_start(
     "Professional Snapshot",
-    "Recruiter signal brief · hkiceflow",
+    f"Recruiter signal brief · {USERNAME}",
     900,
     330
 )
@@ -1363,13 +1361,11 @@ svg += '''
 
 # Roles
 roles = [
-    "软硬件开发工程师",
-    "测试工程师",
-    "交互设计师",
-    "产品经理",
-    "CEO",
-    "剪辑师",
-    "调色师",
+    "全栈开发工程师",
+    "AI 应用开发者",
+    "Qt 桌面应用开发者",
+    "开源项目作者",
+    "自动化工具作者",
 ]
 
 for i, role in enumerate(roles):
@@ -1381,44 +1377,24 @@ for i, role in enumerate(roles):
 
 
 # Public proof
-svg += '''
-    <a href="https://github.com/hkiceflow/mpv_video"
+for i, repo in enumerate(repos[:2]):
+    proof_y = 152 + i * 62
+    svg += f'''
+    <a href="{escape(repo["url"])}"
        target="_blank">
-      <!-- mpv purple logo -->
-      <circle cx="359" cy="174" r="19" fill="#ffffff"/>
-      <circle cx="359" cy="174" r="17" fill="#493078"/>
-      <circle cx="359" cy="174" r="14" fill="#8056c7"/>
-      <circle cx="359" cy="174" r="9.5" fill="#f2edff"/>
-      <path d="M356 168.5 L364.5 174 L356 179.5 Z"
-        fill="#6741a8"/>
+      <circle cx="359" cy="{proof_y + 22}" r="19" fill="#101a30"
+        stroke="#4c8dff" stroke-width="1.5"/>
+      <text x="359" y="{proof_y + 27}" text-anchor="middle"
+        fill="#8abaff" font-size="16"
+        font-family="Segoe UI,Arial">★</text>
 
-      <text x="389" y="173" fill="#f0f3ff" font-size="13"
+      <text x="389" y="{proof_y + 21}" fill="#f0f3ff" font-size="13"
         font-family="Segoe UI,Arial" font-weight="600">
-        mpv_video
+        {escape(repo["name"][:22])}
       </text>
-      <text x="389" y="191" fill="#8abaff" font-size="10"
+      <text x="389" y="{proof_y + 39}" fill="#8abaff" font-size="10"
         font-family="Segoe UI,Arial">
-        github.com/hkiceflow/mpv_video
-      </text>
-    </a>
-
-    <a href="https://space.bilibili.com/368780828"
-       target="_blank">
-      <!-- Bilibili logo -->
-      <rect x="342" y="221" width="34" height="27" rx="7"
-        fill="#00a1d6"/>
-      <path d="M350 220 L346 214 M368 220 L372 214"
-        stroke="#00a1d6" stroke-width="3" stroke-linecap="round"/>
-      <path d="M352 232 V239 M366 232 V239"
-        stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-
-      <text x="389" y="237" fill="#f0f3ff" font-size="13"
-        font-family="Segoe UI,Arial" font-weight="600">
-        哔哩哔哩
-      </text>
-      <text x="389" y="255" fill="#8abaff" font-size="10"
-        font-family="Segoe UI,Arial">
-        space.bilibili.com/368780828
+        ★ {repo["stargazerCount"]} · Forks {repo["forkCount"]}
       </text>
     </a>
 '''
@@ -1459,19 +1435,16 @@ write_svg("brief.svg", svg)
 # 2. Projects
 svg = svg_start("Selected Projects", "Most starred repositories", 900, 300)
 
-selected_repos = [
-    repo for repo in repos
-    if repo["name"].casefold() != "autogrowai"
-][:3]
+selected_repos = repos[:3]
 
 # Project window
-svg += '''
+svg += f'''
     <rect x="28" y="91" width="844" height="184" rx="12"
       fill="#0c1426" stroke="#34415f" stroke-width="1"/>
 
     <text x="48" y="113" fill="#8998b8" font-size="10"
       font-family="Segoe UI,Arial" letter-spacing="1.2">
-      HKICEFLOW / PROJECT WINDOW
+      {escape(USERNAME.upper())} / PROJECT WINDOW
     </text>
 
     <circle cx="842" cy="108" r="7" fill="#55e68a" opacity=".18">
@@ -1912,7 +1885,7 @@ write_svg("heatmap.svg", svg)
 
 # 5. Social identity card
 
-social_svg = '''<svg xmlns="http://www.w3.org/2000/svg"
+social_svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
 width="900" height="220" viewBox="0 0 900 220">
 
 <defs>
@@ -2001,14 +1974,14 @@ width="900" height="220" viewBox="0 0 900 220">
       fill="url(#accent)"
       font-size="43"
       font-family="Segoe UI,Arial"
-      font-weight="600">I</text>
+      font-weight="600">{escape(USERNAME[0].upper())}</text>
 
 <text x="450" y="202"
       text-anchor="middle"
       fill="#8998b8"
       font-size="14"
       font-family="Segoe UI,Arial"
-      letter-spacing="1">@hkiceflow</text>
+      letter-spacing="1">@{escape(USERNAME)}</text>
 <!-- RGB flowing border -->
 <rect x="2" y="2"
   width="896" height="216"
@@ -2099,6 +2072,7 @@ svg = '''
 write_svg("divider.svg", svg)
 
 # 8. Animated GitHub profile card
+profile_name_size = 76 if len(USERNAME) <= 9 else 54
 profile_svg = f'''
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -2243,9 +2217,9 @@ profile_svg = f'''
       <text x="90" y="155"
         fill="#ffffff"
         font-family="Arial, sans-serif"
-        font-size="76"
+        font-size="{profile_name_size}"
         font-weight="bold">
-        iceflow
+        {escape(USERNAME)}
       </text>
 
       <!-- Total stars -->
@@ -2306,7 +2280,7 @@ profile_svg = f'''
         font-size="26"
         letter-spacing="2"
         text-anchor="middle">
-        SINCE {github_since}
+        SINCE {github_since[:10]}
       </text>
 
       <!-- Moving diagonal reflection -->
@@ -2608,8 +2582,26 @@ def generate_collaboration_svg():
 
 # 9. Personal introduction card
 
+intro_name_size = 60 if len(USERNAME) <= 10 else 50
+intro_roles = [
+    "全栈开发工程师 · AI 应用开发者 · 开源作者",
+    "Qt 桌面工具 · 知识库迁移 · 效率工具",
+    "Python · TypeScript · Vue · React · C++",
+]
 
-intro_svg = '''
+intro_roles_svg = ""
+for i, role in enumerate(intro_roles):
+    intro_roles_svg += f'''
+  <text x="450" y="{310 + i * 38}"
+        text-anchor="middle"
+        fill="#DCE6FF"
+        font-family="Segoe UI,Arial,sans-serif"
+        font-size="23">
+    {escape(role)}
+  </text>
+'''
+
+intro_svg = f'''
 <svg xmlns="http://www.w3.org/2000/svg"
      width="900" height="460"
      viewBox="0 0 900 460">
@@ -2820,7 +2812,7 @@ intro_svg = '''
         font-size="19"
         font-weight="600"
         letter-spacing="3">
-    人员简报 · hkiceflow
+    人员简报 · {escape(USERNAME)}
   </text>
 
   <!-- Username -->
@@ -2828,10 +2820,10 @@ intro_svg = '''
         text-anchor="middle"
         fill="#FFFFFF"
         font-family="Segoe UI,Arial,sans-serif"
-        font-size="60"
+        font-size="{intro_name_size}"
         font-weight="700"
         letter-spacing="2">
-    iceflow
+    {escape(USERNAME)}
   </text>
 
   <!-- Greeting -->
@@ -2841,7 +2833,7 @@ intro_svg = '''
         font-family="Segoe UI,Arial,sans-serif"
         font-size="30"
         font-weight="600">
-    👋 : HI！ This's ICEFLOW
+    👋 : HI！ This's {escape(USERNAME)}
   </text>
 
   <!-- Personal statement -->
@@ -2850,7 +2842,7 @@ intro_svg = '''
         fill="#C5D1EA"
         font-family="Segoe UI,Arial,sans-serif"
         font-size="23">
-    Obviously, I am Chinese. 😎
+    {escape(bio)}
   </text>
 
   <!-- Divider -->
@@ -2860,29 +2852,7 @@ intro_svg = '''
         fill="url(#introAccent)"/>
 
   <!-- Professional roles -->
-  <text x="450" y="310"
-        text-anchor="middle"
-        fill="#DCE6FF"
-        font-family="Segoe UI,Arial,sans-serif"
-        font-size="23">
-    VR软硬件开发工程师 · 测试工程师 · 交互设计师
-  </text>
-
-  <text x="450" y="348"
-        text-anchor="middle"
-        fill="#DCE6FF"
-        font-family="Segoe UI,Arial,sans-serif"
-        font-size="23">
-    数据分析师 · 产品经理 · OPC · CEO · 集团顾问
-  </text>
-
-  <text x="450" y="386"
-        text-anchor="middle"
-        fill="#DCE6FF"
-        font-family="Segoe UI,Arial,sans-serif"
-        font-size="23">
-    剪辑师 · 调色师【其余可查看下方列表】
-  </text>
+  {intro_roles_svg}
 
   <!-- Developer identity -->
   <text x="450" y="427"
@@ -2890,7 +2860,7 @@ intro_svg = '''
         fill="#A9B8D8"
         font-family="Segoe UI,Arial,sans-serif"
         font-size="20">
-    MPV（mpv-net）、Stablediffusion（sd项目已弃用）开发者、GTA6移植开发者
+    wandao · dsh-wandao · qt-blueprint-generator 开发者
   </text>
 
   <!-- RGB animated border -->
