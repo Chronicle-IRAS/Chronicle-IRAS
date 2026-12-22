@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Chronicle-IRAS</title>
+  <desc id="desc">A dark indigo spectral cover with a faceted crystal and orbit lines.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#101421"/><stop offset=".58" stop-color="#151a2b"/><stop offset="1" stop-color="#23233c"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".76" cy=".46" r=".47">
+      <stop stop-color="#8376ab" stop-opacity=".33"/><stop offset="1" stop-color="#161928" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f6efff" stop-opacity=".93"/><stop offset=".34" stop-color="#b6b6e7" stop-opacity=".63"/><stop offset="1" stop-color="#5d608e" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="glass2" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#adc6eb" stop-opacity=".14"/><stop offset="1" stop-color="#ece1f6" stop-opacity=".64"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#808599" stop-opacity="0"/><stop offset=".55" stop-color="#b5bdde" stop-opacity=".64"/><stop offset="1" stop-color="#f2c6de" stop-opacity=".16"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="350" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="350" rx="15" fill="url(#base)"/>
+    <rect width="1200" height="350" fill="url(#light)"/>
+    <g fill="none" stroke="#a9aed0" stroke-opacity=".17" stroke-width="1">
+      <circle cx="939" cy="176" r="146"/><circle cx="939" cy="176" r="110"/>
+      <path d="M939 14V337M766 176H1112"/>
+      <ellipse cx="939" cy="176" rx="236" ry="60" transform="rotate(-28 939 176)"/>
+      <ellipse cx="939" cy="176" rx="223" ry="72" transform="rotate(32 939 176)"/>
+    </g>
+    <g fill="none" stroke="url(#line)" stroke-width="1">
+      <path d="M622 277 836 189 939 176 1166 68"/>
+      <path d="M698 299 841 190 1050 211 1170 178"/>
+      <path d="M748 317 846 200 960 228 1178 126"/>
+    </g>
+    <g stroke="#dcdcf5" stroke-width="1.15" stroke-linejoin="round">
+      <path d="M940 34 863 152 939 303 1012 165Z" fill="url(#glass)" stroke-opacity=".82"/>
+      <path d="M940 34 933 165 863 152Z" fill="#e7e8ff" fill-opacity=".34" stroke-opacity=".73"/>
+      <path d="M940 34 1012 165 933 165Z" fill="url(#glass2)" stroke-opacity=".8"/>
+      <path d="M933 165 939 303 863 152Z" fill="#858fbc" fill-opacity=".27" stroke-opacity=".65"/>
+      <path d="M933 165 1012 165 939 303Z" fill="#e9c5df" fill-opacity=".25" stroke-opacity=".75"/>
+      <path d="M863 152 933 165 1012 165" fill="none" stroke-opacity=".85"/>
+    </g>
+    <g fill="#e7e6f5">
+      <circle cx="939" cy="30" r="2"/><circle cx="1112" cy="176" r="2"/><circle cx="766" cy="176" r="1.5"/><circle cx="939" cy="322" r="2"/>
+      <circle cx="1064" cy="81" r="1.9"/><circle cx="810" cy="254" r="1.6"/>
+    </g>
+    <path d="M75 55H135" stroke="#c6cee9" stroke-opacity=".82" stroke-width="1.5"/>
+    <text x="151" y="60" fill="#b5bdd7" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="2.8">PERSONAL ARCHIVE / 01</text>
+    <text x="70" y="172" fill="#f3f4fc" font-family="Georgia,Times New Roman,serif" font-size="68" letter-spacing="-2">Chronicle-IRAS</text>
+    <text x="75" y="212" fill="#c5cada" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">Everything is AI.</text>
+    <path d="M75 263H557" stroke="#aab5d2" stroke-opacity=".23"/>
+    <text x="75" y="289" fill="#9fa9c3" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="1.5">WEB  /  DESKTOP  /  AI AGENTS</text>
+    <text x="1134" y="316" text-anchor="end" fill="#a9a9c7" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="2">IRAS : 001</text>
+    <rect x=".5" y=".5" width="1199" height="349" rx="15" fill="none" stroke="#a5afcf" stroke-opacity=".19"/>
+  </g>
+</svg>
