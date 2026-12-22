@@ -61,21 +61,34 @@
 
 ## 03　技术栈 · Stack
 
-| | |
-| :--- | :--- |
-| **Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-202934?style=flat-square&logo=typescript&logoColor=9dbbf5) ![JavaScript](https://img.shields.io/badge/JavaScript-202934?style=flat-square&logo=javascript&logoColor=e1cf98) ![Vue](https://img.shields.io/badge/Vue-202934?style=flat-square&logo=vuedotjs&logoColor=9ccbb9) ![React](https://img.shields.io/badge/React-202934?style=flat-square&logo=react&logoColor=a2cee6) |
-| **Desktop & Embedded** | ![C++](https://img.shields.io/badge/C%2B%2B-202934?style=flat-square&logo=cplusplus&logoColor=9dbbf5) ![Qt](https://img.shields.io/badge/Qt-202934?style=flat-square&logo=qt&logoColor=9ccbb9) ![ESP32](https://img.shields.io/badge/ESP32-202934?style=flat-square&logo=espressif&logoColor=d9aab9) |
-| **Engineering** | ![Python](https://img.shields.io/badge/Python-202934?style=flat-square&logo=python&logoColor=9dbbf5) ![Git](https://img.shields.io/badge/Git-202934?style=flat-square&logo=git&logoColor=d9aab9) ![Docker](https://img.shields.io/badge/Docker-202934?style=flat-square&logo=docker&logoColor=a2cee6) ![Cloudflare](https://img.shields.io/badge/Cloudflare-202934?style=flat-square&logo=cloudflare&logoColor=e1cf98) |
-| **IDE / 协作** | VS Code · PyCharm · GitHub · GitLab · Markdown · Obsidian |
-| **AI / 学习** | DeepSeek · ChatGPT · AI Agents · PyTorch · Automation |
-| **兴趣** | Open Source · AI Agent · Desktop Apps · 嵌入式开发 |
+<img src="./assets/profile-redesign/stack-panel.svg" width="100%" alt="Web：TypeScript、JavaScript、Vue、React；桌面与嵌入式：C++、Qt、ESP32；工程：Python、Git、Docker、Cloudflare；IDE 与协作：VS Code、PyCharm、GitHub、GitLab、Markdown、Obsidian；AI 与学习：DeepSeek、ChatGPT、AI Agents、PyTorch、Automation；兴趣：Open Source、AI Agents、Desktop Apps、Embedded" />
+
+<details>
+  <summary>查看技术栈文字版</summary>
+
+- **Web：** TypeScript、JavaScript、Vue、React
+- **桌面与嵌入式：** C++、Qt、ESP32
+- **工程：** Python、Git、Docker、Cloudflare
+- **IDE 与协作：** VS Code、PyCharm、GitHub、GitLab、Markdown、Obsidian
+- **AI 与学习：** DeepSeek、ChatGPT、AI Agents、PyTorch、Automation
+- **兴趣：** Open Source、AI Agents、Desktop Apps、嵌入式开发
+
+</details>
 
 ### 技术工具包 · Releases
 
-| 工具 / 项目 | 发布与使用入口 |
-| :--- | :--- |
-| **DSH 万能导插件** | [Releases](https://github.com/Chronicle-IRAS/dsh-wandao/releases) · [使用文档](https://github.com/Chronicle-IRAS/dsh-wandao#readme) |
-| **Qt Blueprint Generator** | [项目源码](https://github.com/Chronicle-IRAS/qt-blueprint-generator) · [Releases](https://github.com/Chronicle-IRAS/qt-blueprint-generator/releases) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Chronicle-IRAS/dsh-wandao/releases"><img src="./assets/profile-redesign/release-dsh.svg" width="100%" alt="DSH 万能导插件发布页" /></a>
+      <p><a href="https://github.com/Chronicle-IRAS/dsh-wandao/releases">Releases</a> &nbsp;·&nbsp; <a href="https://github.com/Chronicle-IRAS/dsh-wandao#readme">使用文档</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Chronicle-IRAS/qt-blueprint-generator/releases"><img src="./assets/profile-redesign/release-qt.svg" width="100%" alt="Qt 蓝图生成器项目发布页" /></a>
+      <p><a href="https://github.com/Chronicle-IRAS/qt-blueprint-generator">项目源码</a> &nbsp;·&nbsp; <a href="https://github.com/Chronicle-IRAS/qt-blueprint-generator/releases">Releases</a></p>
+    </td>
+  </tr>
+</table>
 
 > 可直接安装的版本以各项目实际发布记录为准。
 
