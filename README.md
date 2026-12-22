@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-redesign/night-studio.png" width="100%" alt="夜色中的工作室：临海书桌、显示器与远方城市" />
+  <img src="./assets/profile-redesign/winter-platform.gif" width="100%" alt="冬夜站台：静谧列车与远方城市，细雪缓缓落下" />
   <h1>Chronicle-IRAS</h1>
   <p><em>Everything is AI.</em></p>
   <p>Web Engineering &nbsp;·&nbsp; Desktop Applications &nbsp;·&nbsp; AI Agents</p>
